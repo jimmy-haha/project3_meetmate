@@ -1,0 +1,17 @@
+[Sprint Planning · Connected-Car Telematics · 2026-02-12]
+
+Lukas (PO, Munich): Morning everyone. 这次 sprint 我们要 lock down 后端的 OTA pipeline。
+Yifan (Tech Lead, Shanghai): 没问题。OTA 这边我们已经把 S3 bucket 的权限拆开了, staging 和 prod 现在是分开的 IAM role.
+Lukas: Good. Klaus 在德国侧那边的 firmware signing 怎么样?
+Klaus (Firmware, Munich): We finished signing key rotation last Friday. From this sprint on, every OTA bundle has to be signed with the new HSM-backed key. If the build server isn't updated, the firmware will refuse to flash.
+Yifan: 行,那 build server 这边我让 Ming 周三之前升级好。
+Ming (DevOps, Shanghai): 周三可能有点紧,周四前我保证搞定。
+Lukas: Let's commit to Thursday. AI for Ming: upgrade build server to new HSM key by Feb 19.
+Sara (PM, Berlin): Any blockers for the customer pilot in March?
+Yifan: 我们还在等 legal 那边对数据出境合规的最终确认.
+Lukas: Sara 你能 push 一下 legal 吗?
+Sara: I'll chase Anna from legal today. Decision needed by next Monday.
+Klaus: One more thing — we found a memory leak in the v3.2 firmware on the head unit. It only shows after ~30h continuous run. Severity is medium because reboots clear it, but we should still fix.
+Yifan: 同意。我让 Ling 这个 sprint 排查,P1 处理。
+Lukas: 好的,decision: 这次 sprint 把 OTA pipeline GA + memory leak fix 这两块作为 must-have. Customer pilot 的 go/no-go 我们下周一根据 legal 的回复再定。
+Sara: Sounds good. Let's wrap.

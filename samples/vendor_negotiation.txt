@@ -1,0 +1,14 @@
+[Vendor Call · CloudHost Renewal Negotiation · 2026-02-18]
+
+Maria (Buyer, our side): Thanks for joining, Tom. We're here to discuss the 2026 renewal of our managed Kubernetes contract.
+Tom (CloudHost Sales): Happy to be here. As you know, our list price went up 12% this year, but for renewing customers we can offer 8%.
+Maria: 8% is still a big jump. Our budget committee approved a flat renewal. Honestly, we have a competing quote from another provider at -3% from current.
+Tom: Interesting. Can you share who?
+Maria: I'm not at liberty to say. What I can tell you is that they're offering full migration support and a 99.95% SLA.
+Tom: Let me think. If you commit to a 3-year term and add the premium support tier, I can probably get the increase down to 2%.
+Maria: 3 years is too long. We can do 2 years max. And premium support — we don't really use it, our team handles tier 1 in-house. What about a credit pool instead?
+Tom: Credit pool, like prepaid hours we can draw down? That's interesting. Let me check internally. I'd need to confirm with my director.
+Maria: Sure. We need a final answer by Feb 28 because our procurement freeze starts March 1. If we miss that window, we have to wait until April.
+Tom: Understood. I'll come back to you with a revised proposal by Feb 24. One more thing — we'd love a case study if we land this. Would you consider it?
+Maria: We can discuss a case study once the contract is signed, not before.
+Tom: Fair enough. Talk soon.
